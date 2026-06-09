@@ -1,0 +1,19 @@
+2026-06-09 16:33:31,956 [tax_agent] INFO HTTP Request: POST http://localhost:10000/register "HTTP/1.1 200 OK"
+2026-06-09 16:33:31,956 [tax_agent] INFO Registered with registry (attempt 1)
+2026-06-09 16:33:31,964 [tax_agent] INFO Tax Agent listening on port 10102
+INFO:     Started server process [24152]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10102 (Press CTRL+C to quit)
+2026-06-09 16:34:15,530 [tax_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:34:15,534 [tax_agent] INFO TaxAgent executing | task=aa7be43b-516d-4471-9d7e-d172fd2bbe6b context=f32c75ef-5ac5-4889-b5f9-d9be4fb2877d trace=a6a190c8-5a48-44ba-ac13-db6a5cb0a146 depth=2
+2026-06-09 16:34:16,154 [tax_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: aa7be43b-516d-4471-9d7e-d172fd2bbe6b, context_id: f32c75ef-5ac5-4889-b5f9-d9be4fb2877d).
+2026-06-09 16:34:22,890 [tax_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 16:35:43,281 [tax_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:35:43,281 [tax_agent] INFO TaxAgent executing | task=c18a99d6-096d-483b-885a-9d6140a97f57 context=8277da4e-0be7-492b-8d7c-2cd130b3a2c1 trace=8741352f-e2bd-4c0f-8246-e9cc87f0eabf depth=2
+2026-06-09 16:35:43,281 [tax_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: c18a99d6-096d-483b-885a-9d6140a97f57, context_id: 8277da4e-0be7-492b-8d7c-2cd130b3a2c1).
+2026-06-09 16:35:50,137 [tax_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 16:37:25,256 [tax_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:37:25,256 [tax_agent] INFO TaxAgent executing | task=5ed68fc2-a9e9-41c1-b5bf-e9b2b2313f61 context=ab8c8ff8-97e2-49ec-b437-e2bb45f03690 trace=563d5709-da6e-436b-a60a-7603b650a856 depth=2
+2026-06-09 16:37:25,269 [tax_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: 5ed68fc2-a9e9-41c1-b5bf-e9b2b2313f61, context_id: ab8c8ff8-97e2-49ec-b437-e2bb45f03690).
+2026-06-09 16:37:31,718 [tax_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

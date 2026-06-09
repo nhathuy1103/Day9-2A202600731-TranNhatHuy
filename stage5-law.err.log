@@ -1,0 +1,27 @@
+2026-06-09 16:35:16,445 [law_agent] INFO HTTP Request: POST http://localhost:10000/register "HTTP/1.1 200 OK"
+2026-06-09 16:35:16,445 [law_agent] INFO Registered with registry (attempt 1)
+2026-06-09 16:35:16,460 [law_agent] INFO Law Agent listening on port 10101
+INFO:     Started server process [10892]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10101 (Press CTRL+C to quit)
+2026-06-09 16:35:33,432 [law_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:35:33,448 [law_agent] INFO LawAgent executing | task=606b202d-37f3-4017-8764-fed3745a7297 context=8277da4e-0be7-492b-8d7c-2cd130b3a2c1 trace=8741352f-e2bd-4c0f-8246-e9cc87f0eabf depth=1
+2026-06-09 16:35:34,072 [law_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: 606b202d-37f3-4017-8764-fed3745a7297, context_id: 8277da4e-0be7-492b-8d7c-2cd130b3a2c1).
+2026-06-09 16:35:42,454 [law_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 16:35:42,465 [law_agent] INFO Routing decision: needs_tax=True needs_compliance=False
+2026-06-09 16:35:42,882 [law_agent] INFO HTTP Request: GET http://localhost:10000/discover/tax_question "HTTP/1.1 200 OK"
+2026-06-09 16:35:43,281 [law_agent] INFO HTTP Request: GET http://localhost:10102/.well-known/agent.json "HTTP/1.1 200 OK"
+2026-06-09 16:35:50,143 [law_agent] INFO HTTP Request: POST http://localhost:10102 "HTTP/1.1 200 OK"
+2026-06-09 16:35:50,143 [law_agent] INFO Tax Agent returned 1189 chars
+2026-06-09 16:36:03,943 [law_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 16:37:19,414 [law_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:37:19,416 [law_agent] INFO LawAgent executing | task=c0d69382-206b-4291-83be-b80252d8b9d1 context=ab8c8ff8-97e2-49ec-b437-e2bb45f03690 trace=563d5709-da6e-436b-a60a-7603b650a856 depth=1
+2026-06-09 16:37:19,416 [law_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: c0d69382-206b-4291-83be-b80252d8b9d1, context_id: ab8c8ff8-97e2-49ec-b437-e2bb45f03690).
+2026-06-09 16:37:24,447 [law_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 16:37:24,447 [law_agent] INFO Routing decision: needs_tax=True needs_compliance=False
+2026-06-09 16:37:24,848 [law_agent] INFO HTTP Request: GET http://localhost:10000/discover/tax_question "HTTP/1.1 200 OK"
+2026-06-09 16:37:25,256 [law_agent] INFO HTTP Request: GET http://localhost:10102/.well-known/agent.json "HTTP/1.1 200 OK"
+2026-06-09 16:37:31,724 [law_agent] INFO HTTP Request: POST http://localhost:10102 "HTTP/1.1 200 OK"
+2026-06-09 16:37:31,724 [law_agent] INFO Tax Agent returned 1050 chars
+2026-06-09 16:37:40,296 [law_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

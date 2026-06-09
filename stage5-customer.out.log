@@ -1,0 +1,6 @@
+INFO:     127.0.0.1:50441 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50441 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54119 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54119 - "POST / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60751 - "GET /.well-known/agent.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60751 - "POST / HTTP/1.1" 200 OK

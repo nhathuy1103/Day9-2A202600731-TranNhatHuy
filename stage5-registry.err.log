@@ -1,0 +1,17 @@
+2026-06-09 16:33:25,074 [registry] INFO Starting Registry on port 10000
+INFO:     Started server process [25448]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10000 (Press CTRL+C to quit)
+2026-06-09 16:33:31,956 [registry] INFO Registered agent 'compliance-agent' at http://localhost:10103 (tasks=['compliance_question'])
+2026-06-09 16:33:31,956 [registry] INFO Registered agent 'tax-agent' at http://localhost:10102 (tasks=['tax_question'])
+2026-06-09 16:33:33,984 [registry] INFO Registered agent 'customer-agent' at http://localhost:10100 (tasks=[])
+2026-06-09 16:33:36,108 [registry] INFO Registered agent 'law-agent' at http://localhost:10101 (tasks=['legal_question'])
+2026-06-09 16:34:08,557 [registry] INFO Discovered agent 'law-agent' for task 'legal_question'
+2026-06-09 16:34:14,973 [registry] INFO Discovered agent 'compliance-agent' for task 'compliance_question'
+2026-06-09 16:34:14,973 [registry] INFO Discovered agent 'tax-agent' for task 'tax_question'
+2026-06-09 16:35:16,445 [registry] INFO Registered agent 'law-agent' at http://localhost:10101 (tasks=['legal_question'])
+2026-06-09 16:35:33,019 [registry] INFO Discovered agent 'law-agent' for task 'legal_question'
+2026-06-09 16:35:42,881 [registry] INFO Discovered agent 'tax-agent' for task 'tax_question'
+2026-06-09 16:37:19,007 [registry] INFO Discovered agent 'law-agent' for task 'legal_question'
+2026-06-09 16:37:24,848 [registry] INFO Discovered agent 'tax-agent' for task 'tax_question'

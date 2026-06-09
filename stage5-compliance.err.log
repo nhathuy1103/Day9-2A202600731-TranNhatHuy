@@ -1,0 +1,11 @@
+2026-06-09 16:33:31,956 [compliance_agent] INFO HTTP Request: POST http://localhost:10000/register "HTTP/1.1 200 OK"
+2026-06-09 16:33:31,956 [compliance_agent] INFO Registered with registry (attempt 1)
+2026-06-09 16:33:31,956 [compliance_agent] INFO Compliance Agent listening on port 10103
+INFO:     Started server process [27696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:10103 (Press CTRL+C to quit)
+2026-06-09 16:34:15,373 [compliance_agent] WARNING Deprecated agent card endpoint '/.well-known/agent.json' accessed. Please use '/.well-known/agent-card.json' instead. This endpoint will be removed in a future version.
+2026-06-09 16:34:15,385 [compliance_agent] INFO ComplianceAgent executing | task=263df7ad-d969-43a4-bf4c-97bc081eb331 context=f32c75ef-5ac5-4889-b5f9-d9be4fb2877d trace=a6a190c8-5a48-44ba-ac13-db6a5cb0a146 depth=2
+2026-06-09 16:34:16,021 [compliance_agent] INFO Task not found or task_id not set. Creating new task for event (task_id: 263df7ad-d969-43a4-bf4c-97bc081eb331, context_id: f32c75ef-5ac5-4889-b5f9-d9be4fb2877d).
+2026-06-09 16:34:28,943 [compliance_agent] INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

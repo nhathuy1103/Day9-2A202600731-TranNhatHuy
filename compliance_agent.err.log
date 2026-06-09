@@ -1,0 +1,9 @@
+2026-06-09 15:41:51,685 [compliance_agent] INFO HTTP Request: POST http://localhost:10000/register "HTTP/1.1 200 OK"
+2026-06-09 15:41:51,689 [compliance_agent] INFO Registered with registry (attempt 1)
+2026-06-09 15:41:51,691 [compliance_agent] INFO Compliance Agent listening on port 10103
+INFO:     Started server process [24120]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 10103): only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
